@@ -1,6 +1,6 @@
 ### Project 14 Capacitive Touch
 
-![](C:/Users/asa12/Desktop/11月20日/KS0068/3. Arduino/Project/media/image-20251121101645958.png)
+![](media/image-20251127104809115.png)
 
 **1. Introduction**
 
@@ -15,7 +15,7 @@ This little sensor can "feel" people and metal touch and feedback a high/low vol
 
 **3. Connection Diagram**
 
-![](C:/Users/asa12/Desktop/11月20日/KS0068/3. Arduino/Project/media/image-20251121101754301.png)
+![](media/image-20251127104832521.png)
 
 **4. Sample Code**
 
@@ -46,5 +46,5 @@ void loop()
 
 Done wiring and powered up, upload well the code, then touch the sensor with your finger, both D2 led on the sensor and D13 indicator on UNO board are on. Otherwise, those two indicators are turned off.
 
-![](C:/Users/asa12/Desktop/11月20日/KS0068/3. Arduino/Project/media/image-20251121101953248.png)
+![](media/image-20251127104911790.png)
 
